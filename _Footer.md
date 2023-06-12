@@ -1,3 +1,5 @@
 [ipconfig](https://github.com/stivun18/git/wiki/ipconfig)
 
 [ping](https://github.com/stivun18/git/wiki/ping)
+
+[dir](https://github.com/stivun18/git/wiki/dir)
