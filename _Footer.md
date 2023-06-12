@@ -5,3 +5,5 @@
 [dir](https://github.com/stivun18/git/wiki/dir)
 
 [comp](https://github.com/stivun18/git/wiki/comp)
+
+[chmod](https://github.com/stivun18/git/wiki/chmod)
