@@ -9,3 +9,5 @@
 [chmod](https://github.com/stivun18/git/wiki/chmod)
 
 [dd](https://github.com/stivun18/git/wiki/dd)
+
+[openssl](https://github.com/stivun18/git/wiki/openssl)
