@@ -7,3 +7,5 @@
 [comp](https://github.com/stivun18/git/wiki/comp)
 
 [chmod](https://github.com/stivun18/git/wiki/chmod)
+
+[dd](https://github.com/stivun18/git/wiki/dd)
