@@ -15,3 +15,5 @@
 [nmap](https://github.com/stivun18/git/wiki/nmap)
 
 [netstat](https://github.com/stivun18/git/wiki/netstat)
+
+[sudo](https://github.com/stivun18/git/wiki/sudo)
