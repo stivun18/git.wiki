@@ -3,3 +3,5 @@
 [ping](https://github.com/stivun18/git/wiki/ping)
 
 [dir](https://github.com/stivun18/git/wiki/dir)
+
+[comp](https://github.com/stivun18/git/wiki/comp)
