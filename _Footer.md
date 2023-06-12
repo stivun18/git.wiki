@@ -11,3 +11,5 @@
 [dd](https://github.com/stivun18/git/wiki/dd)
 
 [openssl](https://github.com/stivun18/git/wiki/openssl)
+
+[nmap](https://github.com/stivun18/git/wiki/nmap)
